@@ -71,7 +71,7 @@ ChatApp/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
+git clone https://github.com/Ishfaque-Meerani/Firebase-Chat-App
 ```
 
 ### 2. Open in Android Studio
@@ -141,7 +141,7 @@ The application uses two Firebase services:
 
 Computer Science Student
 
-GitHub: [YOUR-GITHUB-PROFILE-LINK](https://github.com/YOUR-USERNAME)
+GitHub: https://github.com/Ishfaque-Meerani
 
 ---
 
